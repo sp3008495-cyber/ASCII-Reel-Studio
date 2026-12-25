@@ -2,7 +2,7 @@
 
 Turn your photos and videos into moving text art. A fun side project for anyone who thinks pictures look better made of `@#%*+=-:.`
 
-**Live demo:** https://asciireelstudio.vercel.app/
+**Live demo:** https://ascii-reel-studio-wine.vercel.app/
 
 ## ✨ What it does
 
